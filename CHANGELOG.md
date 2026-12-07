@@ -2,6 +2,12 @@
 
 Toate modificările importante aduse proiectului de **Proiectarea Bazelor de Date (PBD)** sunt documentate în acest fișier.
 
+## [v0.6-etapa10-11] - (Săptămânile 10-11)
+### Adăugat / Modificat
+- **Securizare Aplicație (`app/main.py`):** Implementare autentificare cu PBKDF2-HMAC-SHA256 + salt, control acces pe roluri (RBAC: ADMIN, ANTRENOR, MEMBRU), jurnal de audit (`Audit_Log`), validare strictă input și verificare capacitate sală la pontaj.
+- **Modul IA/ML (`app/ml_churn.py`):** Flux complet de predicție a riscului de abandon (extragere SQL cu JOIN, antrenare RandomForestClassifier cu scikit-learn, salvare predicții în tabela `Churn_Predictions`).
+- **Documentație Word (`docs/Tamasan_Bogdan_Proiect_BD.docx`):** Extindere Capitole 3 și 4 cu 4 diagrame noi (arhitectură RBAC, ER, model logic, normalizare FN1–FN3) și documentare completă a modulului ML cu graficul de importanță a atributelor.
+
 ## [v0.5-etapa9-10] - (Săptămâna 9)
 ### Adăugat / Modificat
 - **Aplicație CRUD (`app/main.py`, `app/requirements.txt`):** Dezvoltarea aplicației client în Python conectată la SQLite pentru operații Create, Read, Update, Delete și rapoarte cu JOIN.

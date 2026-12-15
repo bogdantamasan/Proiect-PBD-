@@ -2,6 +2,12 @@
 
 Toate modificările importante aduse proiectului de **Proiectarea Bazelor de Date (PBD)** sunt documentate în acest fișier.
 
+## [v1.0-final] - (Finalizare Proiect)
+### Adăugat / Finalizat
+- Adăugat prezentarea finală PowerPoint (`docs/Tamasan_Bogdan_Prezentare_PBD.pptx`).
+- Actualizat `README.md` cu arhitectura completă, securitatea aplicației, modulul ML și pașii de rulare.
+- Verificare finală a structurii repository-ului și a scripturilor SQL/Python.
+
 ## [v0.6-etapa10-11] - (Săptămânile 10-11)
 ### Adăugat / Modificat
 - **Securizare Aplicație (`app/main.py`):** Implementare autentificare cu PBKDF2-HMAC-SHA256 + salt, control acces pe roluri (RBAC: ADMIN, ANTRENOR, MEMBRU), jurnal de audit (`Audit_Log`), validare strictă input și verificare capacitate sală la pontaj.
